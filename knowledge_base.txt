@@ -1,0 +1,205 @@
+Q:Does it require electricity or batteries to work?
+Q:Is it portable enough to carry in a pocket, bag, or wear on your body?
+Q:Do you wear it on your body or use it for personal hygiene / illumination?
+Q:Do you wear it on your body or use it for personal grooming / lighting?
+Q:Do you wear it on or in your ears for listening to audio?
+Q:Are they small in-ear buds without a connecting headband?
+A:Wireless Earbuds
+A:Over-Ear Headphones
+Q:Is it worn around the wrist?
+Q:Does it have a full color touchscreen with smartwatch apps?
+A:Smartwatch
+A:Fitness Tracker Band
+Q:Is it worn over the eyes like standard eyeglasses?
+A:Smart Glasses
+A:Body Camera
+Q:Is it a handheld personal hygiene or grooming tool?
+Q:Do you use it to brush your teeth?
+A:Electric Toothbrush
+A:Electric Shaver
+Q:Does it emit a beam of light to illuminate dark areas?
+A:Flashlight
+Q:Is it used to take digital photographs through a camera lens?
+A:Digital Camera
+A:Walkie-Talkie Radio
+Q:Does it have an interactive display screen for software or media?
+Q:Can it make cellular phone calls and easily slide into a pocket?
+A:Smartphone
+Q:Is it primarily used for reading or multimedia tasks?
+Q:Is it an E-Ink tablet primarily designed for reading digital books?
+A:Kindle E-Reader
+A:iPad or Tablet
+Q:Is it a dedicated portable handheld video game console?
+A:Nintendo Switch
+A:Digital Voice Recorder
+Q:Is it used for computer data storage or computer pointing input?
+Q:Is it a handheld computer mouse moved across a mousepad?
+A:Wireless Computer Mouse
+Q:Is it a small thumb-sized flash drive plugged directly into a USB slot?
+A:USB Flash Drive
+A:Portable External Hard Drive
+Q:Is it a rechargeable battery pack used to recharge phones on the go?
+A:Power Bank
+Q:Does it produce audio or perform arithmetic calculations?
+Q:Is it a portable speaker that plays music via Bluetooth?
+A:Bluetooth Speaker
+A:Pocket Calculator
+Q:Is it a handheld motorized mini fan that blows air?
+A:Portable Handheld Fan
+Q:Is its primary purpose to supply electrical power to recharge a device's battery?
+A:Charger
+A:Wireless Presenter Clicker
+Q:Is it primarily used in the kitchen for food, cooking, or beverages?
+Q:Is it primarily used for heating, cooking, or baking food?
+Q:Does it heat food quickly using microwaves or rapid hot air?
+Q:Does it use microwave radiation to heat food in seconds or minutes?
+A:Microwave Oven
+A:Air Fryer
+Q:Does it heat or bake dry food items?
+Q:Is it used to toast sliced bread until browned and crispy?
+A:Bread Toaster
+A:Kitchen Baking Oven
+Q:Is it used to steam and cook white or brown rice automatically?
+A:Electric Rice Cooker
+A:Slow Cooker Crockpot
+Q:Is it a large cooling or automated washing appliance?
+Q:Is it a tall cooling appliance used to preserve perishables and milk?
+A:Refrigerator
+A:Kitchen Dishwasher
+Q:Is it used to heat or boil liquids for tea or coffee?
+Q:Does it rapidly boil plain water in a countertop pitcher?
+A:Electric Kettle
+A:Coffee Maker Machine
+Q:Does it chop, puree, or blend ingredients with rotating blades?
+Q:Does it have high-speed spinning blades to blend fruit smoothies?
+A:Kitchen Blender
+A:Food Processor
+Q:Does it have patterned grid plates to bake breakfast waffles?
+A:Waffle Maker
+A:Electric Sandwich Press
+Q:Is it a computer, display, or entertainment workstation device?
+Q:Is it a personal computer or computer monitor?
+Q:Is it a foldable clamshell computer with built-in keyboard and screen?
+A:Laptop Computer
+A:Desktop Computer Monitor
+Q:Is it a large living room television or gaming console?
+Q:Is it a large flat-screen display mounted on a wall for watching television?
+A:Television
+A:Video Game Console
+Q:Is it a standalone board with letter keys used for typing?
+A:Computer Keyboard
+A:Desktop PC Tower
+Q:Is it used for cleaning floors or smoothing fabric wrinkles?
+Q:Does it use powerful suction to clean carpets and floors?
+A:Vacuum Cleaner
+A:Clothes Steam Iron
+Q:Is it a personal hair dryer or a desk reading lamp?
+Q:Does it blow hot air to dry wet hair after bathing?
+A:Hair Dryer
+A:Electric Desk Lamp
+Q:Does it print digital documents and photos onto paper with ink?
+A:Office Paper Printer
+Q:Does it rotate motorized blades to blow cool circulating air in a room?
+A:Electric Table Fan
+A:Space Room Heater
+Q:Is it an item of clothing, personal accessory, or something you wear or carry?
+Q:Is it a bag or luggage carrier used to hold items on the go?
+Q:Is it a bag, case, or container used to transport personal belongings?
+Q:Is it a backpack or a large wheeled travel suitcase?
+Q:Do you wear it on your back using two shoulder straps?
+A:Backpack
+A:Rolling Luggage Suitcase
+Q:Is it a small pocket wallet or a handheld purse?
+Q:Is it a small folding pocket item used for cash, bank cards, and ID?
+A:Pocket Wallet
+A:Women's Handbag
+Q:Is it a large open-top cloth shoulder bag for shopping or groceries?
+A:Canvas Tote Bag
+A:Zippered Pencil Case
+Q:Is it used for carrying sports gear or packing packed lunch?
+Q:Is it an insulated bag used to pack food for lunch?
+A:Insulated Lunch Bag
+A:Gym Duffel Bag
+Q:Is it a waist pack or formal business briefcase?
+Q:Is it worn strapped around the waist or across the chest?
+A:Fanny Pack
+A:Leather Briefcase
+Q:Is it a small soft cloth pouch closed with a drawstring?
+A:Drawstring Jewelry Pouch
+A:Luggage Identification Tag
+Q:Is it worn on your head, face, or eyes?
+Q:Is it eyewear worn directly over the eyes?
+Q:Are the optical lenses darkly tinted to shield eyes from bright sun?
+A:Sunglasses
+A:Prescription Eyeglasses
+Q:Are they watertight goggles worn over the eyes when swimming?
+A:Swimming Goggles
+Q:Does it have a stiff curved front brim to shade your face?
+A:Baseball Cap
+A:Winter Beanie Hat
+Q:Is it ornamental jewelry worn on a finger or around the neck?
+Q:Is it a circular metal band worn on a finger?
+A:Finger Ring
+A:Necklace Chain
+Q:Is it a waist belt or a knitted winter neck scarf?
+Q:Is it worn around the waist of trousers to keep pants in place?
+A:Leather Belt
+A:Winter Neck Scarf
+Q:Is it worn on your hands or outdoor shoes?
+Q:Is it worn over your hands to keep fingers warm in winter?
+A:Pair of Winter Gloves
+A:Pair of Running Shoes
+Q:Is it soft indoor footwear worn casually around the house?
+A:Pair of House Slippers
+Q:Is it something you use to write?
+A:Pen
+A:Formal Necktie
+Q:Is it a stationery, study, paper, or writing instrument?
+Q:Is it primarily a writing, drawing, or highlighting instrument?
+Q:Does it use liquid ink to write?
+Q:Is it a standard ballpoint pen with a small rolling ball tip?
+A:Ballpoint Pen
+A:Permanent Whiteboard Marker
+Q:Does it contain a graphite lead core encased in wood that can be erased?
+Q:Is it Mechanical?
+A:Mechanical Pencil
+A:Wooden Pencil
+A:Fluorescent Text Highlighter
+Q:Is it cutting scissors or a rubber pencil eraser?
+Q:Does it have two sharp pivot blades used to cut paper or cloth?
+A:Pair of Scissors
+A:Rubber Pencil Eraser
+Q:Is it a measuring ruler or a spring-loaded paper stapler?
+Q:Is it a flat marked straight-edge bar used to measure centimeters or inches?
+A:Measuring Ruler
+A:Office Paper Stapler
+Q:Is it a paperclip or a sticky adhesive tape dispenser?
+Q:Is it a small bent wire clip used to temporarily hold sheets together?
+A:Metal Paperclip
+A:Adhesive Tape Dispenser
+Q:Is it a pad of small colored paper sheets with a re-stickable adhesive strip?
+A:Sticky Notes Pad
+A:Spiral Bound Notebook
+Q:Is it used for eating, drinking, or serving food?
+Q:Is it a coffee mug or a portable water bottle?
+Q:Is it a ceramic cup with a handle used for drinking hot coffee or tea?
+A:Coffee Mug
+A:Reusable Water Bottle
+Q:Is it an elegant stemware wine glass?
+A:Wine Glass
+Q:Is it a flat circular dinner plate?
+A:Ceramic Dinner Plate
+Q:Is it a deep curved dish used for soup or cereal?
+A:Soup Bowl
+A:Stainless Steel Fork
+Q:Is it a piece of furniture you sit on (chair or sofa)?
+Q:Is it a single-person seat with four legs and an upright backrest?
+A:Dining Chair
+A:Living Room Sofa Couch
+Q:Is it a rain umbrella or a set of metal door keys?
+Q:Do you hold it open overhead outdoors to shield yourself from rain?
+A:Rain Umbrella
+A:Set of House Keys
+Q:Is it a soft stuffed cushion on which you rest your head while sleeping?
+A:Bed Pillow
+A:Bar of Bath Soap
