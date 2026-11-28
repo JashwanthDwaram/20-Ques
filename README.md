@@ -29,11 +29,11 @@ java KBGenerator
 
 The project is split into five main files:
 
-1. [`Node.java`](file:///d:/DSA%20Project/Node.java):
+1. [`Node.java`](Node.java):
    - Binary tree node storing `data` (`String`), `yesBranch` (`Node` left pointer), `noBranch` (`Node` right pointer), and an `isLeaf()` helper method.
    - Internal nodes store decision questions; leaf nodes store object guesses.
 
-2. [`GameTree.java`](file:///d:/DSA%20Project/GameTree.java):
+2. [`GameTree.java`](GameTree.java):
    - Core decision tree operations.
    - Pre-loaded with a balanced starter knowledge base of common everyday objects.
    - In-place node expansion (replaces a failed guess leaf with an internal question node and 2 new leaves).
@@ -41,16 +41,16 @@ The project is split into five main files:
    - Case-insensitive $O(1)$ duplicate prevention using a `HashSet<String>`.
    - Tree statistics and metric calculations (node counts, leaf counts, height).
 
-3. [`TreeStorage.java`](file:///d:/DSA%20Project/TreeStorage.java):
+3. [`TreeStorage.java`](TreeStorage.java):
    - File persistence system saving and loading `knowledge_base.txt`.
    - Uses Depth-First Search (DFS) preorder traversal with `Q:` and `A:` record markers to uniquely serialize and deserialize the full binary tree.
 
-4. [`Main.java`](file:///d:/DSA%20Project/Main.java):
+4. [`Main.java`](Main.java):
    - Interactive CLI console menu.
    - Uses a `Stack<Node>` for Undo / Go Back at any question during gameplay.
    - Handles case-insensitive input (`yes/y`, `no/n`, `back/b`).
 
-5. [`KBGenerator.java`](file:///d:/DSA%20Project/KBGenerator.java):
+5. [`KBGenerator.java`](KBGenerator.java):
    - Generator utility that builds a balanced 100-object binary decision tree (199 nodes, 99 questions, 100 leaves) across 6 everyday categories and saves it to `knowledge_base.txt`.
 
 ---
