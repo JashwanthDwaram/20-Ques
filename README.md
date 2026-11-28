@@ -55,19 +55,6 @@ The project is split into five main files:
 
 ---
 
-## Data Structures & Algorithms (Viva Cheat Sheet)
-
-| Feature / Operation | Data Structure Used | Time Complexity | Space Complexity | Viva Explanation |
-| :--- | :--- | :--- | :--- | :--- |
-| **Game Decision Traversal** | Binary Tree (Linked) | $O(h)$ ($O(\log N)$ balanced, $O(N)$ worst) | $O(1)$ pointers | Traversal follows `yesBranch` (left) or `noBranch` (right) down the height $h$ of the tree. |
-| **Self-Learning (Node Expansion)** | In-Place Node Mutation | $O(1)$ | $O(1)$ | Mutates the failed leaf's `data` to the new question and attaches 2 new leaf nodes. |
-| **Undo / Backtrack** | `java.util.Stack` | $O(1)$ push / pop | $O(h)$ | LIFO (Last-In-First-Out) property allows reverting to the immediately preceding question node. |
-| **Duplicate Prevention** | `java.util.HashSet` | $O(1)$ average | $O(L)$ where $L$ = leaf count | Hash table lookup checks normalized item names instantly before learning a new object. |
-| **Live Tree Inspection** | `java.util.Queue` (BFS) | $O(N)$ | $O(W)$ where $W$ = max level width | FIFO order processes depth $d$ before depth $d+1$, printing the tree level-by-level. |
-| **File Persistence** | DFS Preorder (Recursion) | $O(N)$ | $O(h)$ recursion stack | Serializes Root $\rightarrow$ Left $\rightarrow$ Right with `Q:` and `A:` markers for unambiguous reconstruction. |
-
----
-
 ## Mathematical Full Binary Tree Property
 In any full binary tree (where every question node has exactly two children and every guess is a leaf):
 $$\text{Total Nodes } (N) = 2L - 1$$
