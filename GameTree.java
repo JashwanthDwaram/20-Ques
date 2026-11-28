@@ -222,10 +222,10 @@ public class GameTree {
     // =========================================================================
 
     /**
-     * Dynamically expands the tree when the AI makes an incorrect guess at a leaf.
+     * Dynamically expands the tree when the game makes an incorrect guess at a leaf.
      * 
      * HOW IT WORKS (DSA Explanation for Viva):
-     *  1. `leafNode` currently holds the AI's failed guess (e.g., "Pen").
+     *  1. `leafNode` currently holds the failed guess (e.g., "Pen").
      *  2. The user supplies:
      *     - `newObject`: The object they were thinking of (e.g., "Pencil").
      *     - `newQuestion`: A question distinguishing `newObject` from `leafNode.data`.
@@ -238,7 +238,7 @@ public class GameTree {
      * Time Complexity: O(1) - Constant time pointer reconfiguration.
      * Space Complexity: O(1) - Only two new Node instances created.
      * 
-     * @param leafNode     The leaf node where the AI failed.
+     * @param leafNode     The leaf node where the guess failed.
      * @param newObject    The user's actual object.
      * @param newQuestion  The question that differentiates them.
      * @param isYesForNew  True if "yes" corresponds to newObject, false otherwise.

@@ -37,7 +37,7 @@ public class Main {
         // INITIALIZATION: Load from knowledge_base.txt or build starter
         // -------------------------------------------------------------
         System.out.println("==========================================================================");
-        System.out.println("       WELCOME TO THE 20 QUESTIONS AI GAME (CSM228 DSA PROJECT)          ");
+        System.out.println("         WELCOME TO THE 20 QUESTIONS GAME (CSM228 DSA PROJECT)           ");
         System.out.println("                Theme: Common Everyday Objects                           ");
         System.out.println("==========================================================================");
 
@@ -163,8 +163,8 @@ public class Main {
                     System.out.println("  [!] Invalid input! Please enter 'yes' ('y'), 'no' ('n'), or 'back' ('b').");
                 }
             } else {
-                // Leaf Node: The AI's guess
-                System.out.printf("\n  [AI Guess]: Are you thinking of a \"%s\"?\n  Your answer (yes/no/back): ", curr.data);
+                // Leaf Node: The game's guess
+                System.out.printf("\n  [My Guess]: Are you thinking of a \"%s\"?\n  Your answer (yes/no/back): ", curr.data);
                 String input = scanner.nextLine().trim().toLowerCase();
 
                 if (input.equals("back") || input.equals("b")) {
@@ -177,7 +177,7 @@ public class Main {
                     // Continue the loop to allow re-answering the previous question
                     continue;
                 } else if (input.equals("yes") || input.equals("y")) {
-                    System.out.println("\n  [WIN] HOORAY! I guessed it correctly! The AI wins this round!");
+                    System.out.println("\n  [WIN] HOORAY! I guessed it correctly! I win this round!");
                     break;
                 } else if (input.equals("no") || input.equals("n")) {
                     System.out.println("\n  [LOST] I give up! You outsmarted me!");
@@ -195,7 +195,7 @@ public class Main {
     // =========================================================================
 
     /**
-     * Prompts the user to teach the AI a new object and updates the knowledge tree.
+     * Prompts the user to teach the game a new object and updates the knowledge tree.
      */
     private static void handleLearningPhase(Scanner scanner, GameTree gameTree, Node failedLeaf) {
         System.out.println("\n--------------------------------------------------------------------------");
