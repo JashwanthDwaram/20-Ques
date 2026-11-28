@@ -1,4 +1,4 @@
-# 20 Questions AI Game (Everyday Objects Edition)
+# 20 Questions Game (Everyday Objects Edition)
 ### Course Project: Data Structures (CSM228)
 
 A "20 Questions" game in standard Java. It uses a binary decision tree that adds new questions and guesses when a guess is wrong, and saves the tree across runs using DFS preorder traversal.
