@@ -1,11 +1,11 @@
 # 20 Questions AI Game (Everyday Objects Edition)
 ### Course Project: Data Structures (CSM228)
 
-A self-learning "20 Questions" artificial intelligence game implemented in standard Java. The game uses a custom **Binary Decision Tree** that dynamically expands its knowledge base whenever a player outsmarts the AI, and persists its learned memory across runs using **DFS Preorder Traversal**.
+A "20 Questions" game in standard Java. It uses a binary decision tree that adds new questions and guesses when a guess is wrong, and saves the tree across runs using DFS preorder traversal.
 
 ---
 
-## 🚀 Quick Start (Compiling & Running)
+## Quick Start (Compiling & Running)
 
 No external libraries, build tools, Maven, or Gradle are required. Uses standard Java SE.
 
@@ -25,37 +25,37 @@ java KBGenerator
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
-The project is structured into modular, beginner-friendly files with clear inline comments:
+The project is split into five main files:
 
-1. **[`Node.java`](file:///d:/DSA%20Project/Node.java)**:
-   - Custom Binary Tree node storing `data` (`String`), `yesBranch` (`Node` left pointer), `noBranch` (`Node` right pointer), and an `isLeaf()` helper method.
+1. [`Node.java`](file:///d:/DSA%20Project/Node.java):
+   - Binary tree node storing `data` (`String`), `yesBranch` (`Node` left pointer), `noBranch` (`Node` right pointer), and an `isLeaf()` helper method.
    - Internal nodes store decision questions; leaf nodes store object guesses.
 
-2. **[`GameTree.java`](file:///d:/DSA%20Project/GameTree.java)**:
-   - Encapsulates the core decision tree operations.
+2. [`GameTree.java`](file:///d:/DSA%20Project/GameTree.java):
+   - Core decision tree operations.
    - Pre-loaded with a balanced starter knowledge base of common everyday objects.
-   - Dynamic in-place node expansion (converting a failed guess leaf into an internal question node with 2 new leaves).
+   - In-place node expansion (replaces a failed guess leaf with an internal question node and 2 new leaves).
    - Breadth-First Search (BFS) level-order live tree inspector using a FIFO `Queue`.
    - Case-insensitive $O(1)$ duplicate prevention using a `HashSet<String>`.
    - Tree statistics and metric calculations (node counts, leaf counts, height).
 
-3. **[`TreeStorage.java`](file:///d:/DSA%20Project/TreeStorage.java)**:
+3. [`TreeStorage.java`](file:///d:/DSA%20Project/TreeStorage.java):
    - File persistence system saving and loading `knowledge_base.txt`.
-   - Uses **Depth-First Search (DFS) Preorder traversal** with `Q:` and `A:` record markers to uniquely serialize and deserialize the full binary tree.
+   - Uses Depth-First Search (DFS) preorder traversal with `Q:` and `A:` record markers to uniquely serialize and deserialize the full binary tree.
 
-4. **[`Main.java`](file:///d:/DSA%20Project/Main.java)**:
-   - Crash-proof, interactive CLI console menu.
-   - Implements a **`Stack<Node>`** to provide an instant **Undo / Go Back** feature at any question during gameplay.
-   - Manages graceful input handling (accepts `yes/y`, `no/n`, `back/b`, case-insensitive).
+4. [`Main.java`](file:///d:/DSA%20Project/Main.java):
+   - Interactive CLI console menu.
+   - Uses a `Stack<Node>` for Undo / Go Back at any question during gameplay.
+   - Handles case-insensitive input (`yes/y`, `no/n`, `back/b`).
 
-5. **[`KBGenerator.java`](file:///d:/DSA%20Project/KBGenerator.java)**:
-   - Companion generator utility that builds a perfectly balanced **100-object Binary Decision Tree** (199 nodes, 99 questions, 100 leaves) across 6 intuitive everyday categories and saves it to `knowledge_base.txt`.
+5. [`KBGenerator.java`](file:///d:/DSA%20Project/KBGenerator.java):
+   - Generator utility that builds a balanced 100-object binary decision tree (199 nodes, 99 questions, 100 leaves) across 6 everyday categories and saves it to `knowledge_base.txt`.
 
 ---
 
-## 🧠 Data Structures & Algorithms (Viva Cheat Sheet)
+## Data Structures & Algorithms (Viva Cheat Sheet)
 
 | Feature / Operation | Data Structure Used | Time Complexity | Space Complexity | Viva Explanation |
 | :--- | :--- | :--- | :--- | :--- |
@@ -68,16 +68,16 @@ The project is structured into modular, beginner-friendly files with clear inlin
 
 ---
 
-## 🎓 Mathematical Full Binary Tree Property
-In any **Full Binary Tree** (where every question node has exactly two children and every guess is a leaf):
+## Mathematical Full Binary Tree Property
+In any full binary tree (where every question node has exactly two children and every guess is a leaf):
 $$\text{Total Nodes } (N) = 2L - 1$$
 $$\text{Internal Questions } (I) = L - 1$$
-- For the starter tree of **15 leaves**, $N = 2(15) - 1 = 29$ nodes and $I = 14$ questions.
-- Adding 1 new object expands 1 leaf into 1 question + 2 leaves (net $+2$ nodes and $+1$ leaf), perfectly preserving this relationship ($16 \text{ leaves} \implies 31 \text{ nodes}$).
+- For the starter tree of 15 leaves, $N = 2(15) - 1 = 29$ nodes and $I = 14$ questions.
+- Adding 1 new object expands 1 leaf into 1 question + 2 leaves (net $+2$ nodes and $+1$ leaf), preserving this relationship ($16 \text{ leaves} \implies 31 \text{ nodes}$).
 
 ---
 
-## 🧪 Automated Sanity Test Suite
+## Automated Sanity Test Suite
 Run `java SanityTest` to execute all 6 automated validation tests:
 - `[Test 1/6]` Starter Tree Initialization & Full Binary Tree properties.
 - `[Test 2/6]` In-Place Dynamic Node Conversion (Self-Learning).
